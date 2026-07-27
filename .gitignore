@@ -1,0 +1,130 @@
+# ==================================
+# Wireshark Master Academy
+# Git Ignore Configuration
+# ==================================
+
+# Operating System Files
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+---
+
+# Editor Files
+
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# JetBrains
+.idea/
+
+---
+
+# Temporary Files
+
+*.tmp
+*.temp
+*.bak
+*.swp
+
+---
+
+# Logs
+
+*.log
+
+---
+
+# Packet Capture Files
+
+# Large PCAP files should not be committed directly
+*.pcap
+*.pcapng
+
+# Exception:
+# Small educational PCAP files may be added manually
+
+---
+
+# Malware Samples
+
+# Never upload malware samples
+*.exe
+*.dll
+*.bin
+*.elf
+
+---
+
+# Virtual Machines
+
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+
+---
+
+# Archives
+
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+---
+
+# Environment Files
+
+.env
+.env.*
+
+---
+
+# Build Files
+
+bin/
+obj/
+
+---
+
+# Python
+
+__pycache__/
+*.py[cod]
+
+---
+
+# Node
+
+node_modules/
+
+---
+
+# OS Security Tools Output
+
+*.csv
+*.json
+*.xml
+
+# Ignore generated reports if needed
+reports/generated/
+
+---
+
+# Local Lab Files
+
+Labs/Local/
+VMs/

@@ -1,0 +1,67 @@
+MIT License
+
+Copyright (c) 2026 Wireshark Master Academy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+---
+
+# Educational Use Notice
+
+Wireshark Master Academy contains educational cybersecurity materials.
+
+The content is intended for:
+
+- Learning
+- Research
+- Authorized security testing
+- Defensive security education
+
+Users are responsible for ensuring that all activities are performed in legal and authorized environments.
+
+---
+
+# Cybersecurity Disclaimer
+
+This repository does not encourage:
+
+- Unauthorized access
+- Illegal scanning
+- Data theft
+- Malicious activity
+
+Security techniques should only be applied to systems where proper permission has been obtained.
+
+---
+
+# Content Ownership
+
+Documentation, examples, and educational materials in this repository are provided under the MIT License unless otherwise stated.
+
+Third-party tools, software, and resources remain under their respective licenses.
+
+---
+
+# Contributions
+
+Contributions submitted to this project are accepted under the same MIT License unless otherwise specified.
+
+By contributing, contributors agree that their submissions may be used, modified, and distributed as part of this project.
