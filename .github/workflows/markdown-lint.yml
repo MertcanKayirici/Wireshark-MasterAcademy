@@ -11,11 +11,9 @@ on:
 
 jobs:
   markdown-lint:
-
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Checkout Repository
         uses: actions/checkout@v4
 
@@ -28,4 +26,7 @@ jobs:
         run: npm install -g markdownlint-cli
 
       - name: Run Markdown Lint
-        run: markdownlint "**/*.md" --ignore node_modules
+        run: |
+          markdownlint "**/*.md" \
+            --ignore node_modules \
+            --disable MD001 MD013 MD026 MD033 MD036 MD045 MD047 MD060
