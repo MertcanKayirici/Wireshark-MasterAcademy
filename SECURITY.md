@@ -3,8 +3,6 @@
 > Security guidelines and the vulnerability reporting process for the
 > Wireshark Master Academy project.
 
----
-
 ## Overview
 
 The Wireshark Master Academy project takes security and responsible
@@ -26,29 +24,24 @@ Security issues may still occur in:
 
 This document explains how security issues should be reported.
 
----
-
 ## Supported Versions
 
 Security updates are provided only for the actively maintained version
 of this project.
 
 | Version | Supported |
-| :------ | :-------: |
+| -------- | :-------: |
 | Main Branch | ✅ |
 
 Older versions may not receive security fixes.
 
----
-
 ## Reporting a Security Issue
 
-If you discover a security vulnerability, please report it responsibly.
+If you discover a security vulnerability, please report it
+responsibly.
 
 Do **not** publicly disclose the issue before it has been reviewed by
 the maintainers.
-
----
 
 ## What to Report
 
@@ -93,8 +86,6 @@ Include:
 
 Please remove any sensitive information before sharing.
 
----
-
 ## Responsible Disclosure
 
 Security researchers and contributors should:
@@ -103,8 +94,6 @@ Security researchers and contributors should:
 - Avoid publishing vulnerability details immediately.
 - Avoid accessing unauthorized systems.
 - Avoid collecting private information.
-
----
 
 ## Scope
 
@@ -133,8 +122,6 @@ Examples:
 - Unsafe default configurations
 - Accidental exposure risks
 
----
-
 ## Out of Scope
 
 The following are generally **not** considered security
@@ -145,8 +132,6 @@ vulnerabilities:
 - Feature requests
 - Learning content improvements
 
----
-
 ## Security Best Practices
 
 Users of this repository should:
@@ -155,8 +140,6 @@ Users of this repository should:
 - Never test against unauthorized systems.
 - Protect sensitive information.
 - Follow responsible security practices.
-
----
 
 ## Educational Disclaimer
 
@@ -169,8 +152,6 @@ Wireshark Master Academy is intended for:
 All activities must be performed legally and only with proper
 authorization.
 
----
-
 ## Contact
 
 For security-related reports, please use the repository's official
@@ -181,8 +162,6 @@ Include the following information:
 - Security issue description
 - Impact assessment
 - Reproduction details
-
----
 
 ## Thank You
 
