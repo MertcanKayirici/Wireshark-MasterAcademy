@@ -108,39 +108,29 @@ Explore the academy through comprehensive documentation, real-world packet captu
 
 ---
 
-# 📊 Visual Learning
+## 📊 Visual Learning
 
-Networking concepts become significantly easier to understand when they are visualized.
+Networking concepts become significantly easier to understand when they
+are visualized.
 
-This academy includes professionally designed diagrams covering packet flow, protocol communication, encapsulation, packet structures, and real-world Wireshark analysis techniques.
+This academy includes professional diagrams explaining packet flow,
+protocol communication, packet structures, and real-world Wireshark
+analysis workflows.
 
-| Diagram | Included |
-|:---------|:--------:|
-| Packet Capture Workflow | ✅ |
-| Wireshark Interface Overview | ✅ |
-| OSI Model Analysis | ✅ |
-| TCP/IP Model | ✅ |
-| Encapsulation & Decapsulation | ✅ |
-| Ethernet Frame Structure | ✅ |
-| IPv4 Packet Structure | ✅ |
-| IPv6 Packet Structure | ✅ |
-| TCP Header Analysis | ✅ |
-| UDP Header Analysis | ✅ |
-| ICMP Packet Structure | ✅ |
-| ARP Resolution Process | ✅ |
-| DNS Resolution Workflow | ✅ |
-| DHCP Communication | ✅ |
-| HTTP Request / Response | ✅ |
-| HTTPS & TLS Handshake | ✅ |
-| TCP Three-Way Handshake | ✅ |
-| TCP Connection Termination | ✅ |
-| Packet Journey Across the Network | ✅ |
-| Display Filter Workflow | ✅ |
-| Capture Filter Workflow | ✅ |
-| Packet Analysis Workflow | ✅ |
-| Expert Information Analysis | ✅ |
-| Follow TCP Stream | ✅ |
-| Network Troubleshooting Workflow | ✅ |
+| TCP Three-Way Handshake | Packet Capture Workflow |
+|:-----------------------:|:-----------------------:|
+| <img src="Assets/Diagrams/09_TCP_Three_Way_Handshake.png" width="450"> | <img src="Assets/Diagrams/01_Packet_Capture_Workflow.png" width="450"> |
+
+| OSI Layer Analysis | Ethernet Frame Structure |
+|:------------------:|:------------------------:|
+| <img src="Assets/Diagrams/03_OSI_Layer_Analysis.png" width="450"> | <img src="Assets/Diagrams/05_Ethernet_Frame_Structure.png" width="450"> |
+
+| DNS Resolution Workflow | TLS Handshake |
+|:-----------------------:|:-------------:|
+| <img src="Assets/Diagrams/10_DNS_Resolution_Workflow.png" width="450"> | <img src="Assets/Diagrams/12_TLS_Handshake.png" width="450"> |
+
+> 📁 Explore all **15+ professional diagrams** in the
+> [`Assets/Diagrams`](./Assets/Diagrams) directory.
 
 ---
 
