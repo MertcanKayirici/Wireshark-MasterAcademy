@@ -187,6 +187,6 @@ Please include:
 
 ---
 
-# Thank You
+## Thank You
 
 Responsible security reporting helps improve the quality and safety of Wireshark Master Academy for everyone.
