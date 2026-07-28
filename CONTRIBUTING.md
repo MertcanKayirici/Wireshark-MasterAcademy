@@ -1,14 +1,16 @@
 # Contributing Guide
 
-> Guidelines for contributing educational content, documentation, labs, quizzes, and improvements to the Wireshark Master Academy project.
+> Guidelines for contributing educational content, documentation, labs,
+> quizzes, and improvements to the Wireshark Master Academy project.
 
 ---
 
-# Overview
+## Overview
 
 Thank you for your interest in contributing to Wireshark Master Academy.
 
-This project aims to create a structured cybersecurity learning platform focused on:
+This project aims to create a structured cybersecurity learning
+platform focused on:
 
 - Network analysis
 - Packet investigation
@@ -16,15 +18,16 @@ This project aims to create a structured cybersecurity learning platform focused
 - Blue Team operations
 - Defensive security skills
 
-The purpose of contributions is to improve the quality, accuracy, and accessibility of cybersecurity education.
+The purpose of contributions is to improve the quality, accuracy, and
+accessibility of cybersecurity education.
 
 ---
 
-# How You Can Contribute
+## How You Can Contribute
 
-There are several ways to contribute:
+There are several ways to contribute.
 
-## Documentation
+### Documentation
 
 Examples:
 
@@ -34,9 +37,7 @@ Examples:
 - Improve readability
 - Update outdated information
 
----
-
-## Labs
+### Labs
 
 Contribute practical exercises such as:
 
@@ -45,9 +46,7 @@ Contribute practical exercises such as:
 - Protocol challenges
 - Blue Team exercises
 
----
-
-## Quizzes
+### Quizzes
 
 Improve assessment content by adding:
 
@@ -56,9 +55,7 @@ Improve assessment content by adding:
 - Difficulty improvements
 - Practical analysis questions
 
----
-
-## Resources
+### Resources
 
 Contribute educational materials:
 
@@ -69,7 +66,7 @@ Contribute educational materials:
 
 ---
 
-# Contribution Workflow
+## Contribution Workflow
 
 Follow these steps:
 
@@ -81,27 +78,33 @@ Follow these steps:
 
 ---
 
-# Branch Naming Rules
+## Branch Naming Rules
 
 Use clear and descriptive branch names.
 
 Examples:
 
-Feature:
+**Feature**
 
-    feature/add-dns-lab
+```text
+feature/add-dns-lab
+```
 
-Documentation:
+**Documentation**
 
-    docs/improve-blue-team-guide
+```text
+docs/improve-blue-team-guide
+```
 
-Fix:
+**Fix**
 
-    fix/update-tcp-section
+```text
+fix/update-tcp-section
+```
 
 ---
 
-# Documentation Standards
+## Documentation Standards
 
 All educational content should follow a consistent structure.
 
@@ -119,7 +122,7 @@ Recommended structure:
 
 ---
 
-# Markdown Guidelines
+## Markdown Guidelines
 
 Documentation should be:
 
@@ -144,11 +147,11 @@ Avoid:
 
 ---
 
-# Lab Contribution Standards
+## Lab Contribution Standards
 
-New labs should contain:
+New labs should contain the following.
 
-## Lab Information
+### Lab Information
 
 Include:
 
@@ -157,15 +160,11 @@ Include:
 - Estimated completion time
 - Required knowledge
 
----
-
-## Learning Objectives
+### Learning Objectives
 
 Explain what students should learn after completing the lab.
 
----
-
-## Environment
+### Environment
 
 Describe:
 
@@ -174,9 +173,7 @@ Describe:
 - Virtual machines
 - Network setup
 
----
-
-## Practical Tasks
+### Practical Tasks
 
 Labs should include:
 
@@ -185,9 +182,7 @@ Labs should include:
 - Expected results
 - Analysis questions
 
----
-
-## Challenges
+### Challenges
 
 Advanced tasks are encouraged.
 
@@ -200,7 +195,7 @@ Examples:
 
 ---
 
-# PCAP Contribution Rules
+## PCAP Contribution Rules
 
 PCAP files must be educational and safe.
 
@@ -219,9 +214,9 @@ Do not include:
 
 ---
 
-# Quiz Contribution Rules
+## Quiz Contribution Rules
 
-New quizzes should focus on understanding, not only memorization.
+New quizzes should focus on understanding rather than memorization.
 
 Questions should test:
 
@@ -238,18 +233,18 @@ Each question should include:
 
 ---
 
-# Cybersecurity Content Rules
+## Cybersecurity Content Rules
 
 All contributions must follow ethical security principles.
 
-Allowed:
+### Allowed
 
 - Defensive security examples
 - Authorized laboratory environments
 - Detection techniques
 - Analysis methodologies
 
-Not allowed:
+### Not Allowed
 
 - Unauthorized attack instructions
 - Real target exploitation
@@ -258,11 +253,11 @@ Not allowed:
 
 ---
 
-# Pull Request Guidelines
+## Pull Request Guidelines
 
-Every Pull Request should include:
+Every Pull Request should include the following.
 
-## Description
+### Description
 
 Explain:
 
@@ -270,18 +265,14 @@ Explain:
 - What problem does it solve?
 - Why is this change useful?
 
----
-
-## Testing
+### Testing
 
 Explain:
 
 - What was tested?
-- Any limitations?
+- Are there any limitations?
 
----
-
-## Additional Information
+### Additional Information
 
 Include:
 
@@ -291,29 +282,29 @@ Include:
 
 ---
 
-# Commit Message Standards
+## Commit Message Standards
 
 Commit messages should clearly describe changes.
 
 Good examples:
 
-    Add DNS analysis laboratory
-
-    Improve TCP protocol documentation
-
-    Fix incorrect Wireshark filter examples
+```text
+Add DNS analysis laboratory
+Improve TCP protocol documentation
+Fix incorrect Wireshark filter examples
+```
 
 Bad examples:
 
-    Update
-
-    Fix stuff
-
-    Changes
+```text
+Update
+Fix stuff
+Changes
+```
 
 ---
 
-# Review Process
+## Review Process
 
 Pull Requests are reviewed for:
 
@@ -321,11 +312,11 @@ Pull Requests are reviewed for:
 - Educational value
 - Security standards
 - Documentation quality
-- Consistency with project structure
+- Consistency with the project structure
 
 ---
 
-# Contributor Responsibilities
+## Contributor Responsibilities
 
 Contributors should:
 
@@ -336,6 +327,7 @@ Contributors should:
 
 ---
 
-# Thank You
+## Thank You
 
-Every contribution helps improve Wireshark Master Academy and supports the growth of cybersecurity knowledge.
+Every contribution helps improve Wireshark Master Academy and supports
+the growth of cybersecurity knowledge.
