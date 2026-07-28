@@ -1,12 +1,14 @@
 # Security Policy
 
-> Security guidelines and vulnerability reporting process for the Wireshark Master Academy project.
+> Security guidelines and the vulnerability reporting process for the
+> Wireshark Master Academy project.
 
 ---
 
-# Overview
+## Overview
 
-The Wireshark Master Academy project takes security and responsible disclosure seriously.
+The Wireshark Master Academy project takes security and responsible
+disclosure seriously.
 
 Although this repository mainly contains:
 
@@ -15,7 +17,7 @@ Although this repository mainly contains:
 - Labs
 - Educational resources
 
-security issues may still occur in:
+Security issues may still occur in:
 
 - Documentation examples
 - Repository configuration
@@ -26,31 +28,33 @@ This document explains how security issues should be reported.
 
 ---
 
-# Supported Versions
+## Supported Versions
 
-Security updates are provided for the actively maintained version of the project.
+Security updates are provided only for the actively maintained version
+of this project.
 
-Current supported version:
-
-    Latest Main Branch
+| Version | Supported |
+| :------ | :-------: |
+| Main Branch | ✅ |
 
 Older versions may not receive security fixes.
 
 ---
 
-# Reporting a Security Issue
+## Reporting a Security Issue
 
 If you discover a security vulnerability, please report it responsibly.
 
-Do not publicly disclose the issue before it has been reviewed.
+Do **not** publicly disclose the issue before it has been reviewed by
+the maintainers.
 
 ---
 
-# What To Report
+## What to Report
 
-Include as much information as possible:
+Please include as much information as possible.
 
-## Description
+### Description
 
 Explain:
 
@@ -58,22 +62,18 @@ Explain:
 - Where does it exist?
 - Why is it a security concern?
 
----
+### Impact
 
-## Impact
+Describe the potential impact.
 
-Explain possible effects:
-
-Examples:
+Examples include:
 
 - Information exposure
 - Unsafe laboratory configuration
 - Incorrect security guidance
-- Repository security weakness
+- Repository security weaknesses
 
----
-
-## Reproduction Steps
+### Reproduction Steps
 
 Provide:
 
@@ -82,9 +82,7 @@ Provide:
 - Expected behavior
 - Actual behavior
 
----
-
-## Evidence
+### Evidence
 
 Include:
 
@@ -93,26 +91,26 @@ Include:
 - Relevant files
 - Technical details
 
-Remove sensitive information before sharing.
+Please remove any sensitive information before sharing.
 
 ---
 
-# Responsible Disclosure
+## Responsible Disclosure
 
 Security researchers and contributors should:
 
-- Give maintainers reasonable time to investigate.
+- Give the maintainers reasonable time to investigate.
 - Avoid publishing vulnerability details immediately.
 - Avoid accessing unauthorized systems.
 - Avoid collecting private information.
 
 ---
 
-# Scope
+## Scope
 
-Security reports may include:
+Security reports may include the following.
 
-## Repository Security
+### Repository Security
 
 Examples:
 
@@ -120,9 +118,7 @@ Examples:
 - Unsafe configurations
 - Permission issues
 
----
-
-## Educational Content
+### Educational Content
 
 Examples:
 
@@ -130,9 +126,7 @@ Examples:
 - Dangerous examples
 - Misleading explanations
 
----
-
-## Lab Environments
+### Lab Environments
 
 Examples:
 
@@ -141,9 +135,10 @@ Examples:
 
 ---
 
-# Out of Scope
+## Out of Scope
 
-The following are generally not security vulnerabilities:
+The following are generally **not** considered security
+vulnerabilities:
 
 - Documentation suggestions
 - Formatting problems
@@ -152,7 +147,7 @@ The following are generally not security vulnerabilities:
 
 ---
 
-# Security Best Practices
+## Security Best Practices
 
 Users of this repository should:
 
@@ -163,23 +158,25 @@ Users of this repository should:
 
 ---
 
-# Educational Disclaimer
+## Educational Disclaimer
 
-Wireshark Master Academy exists for:
+Wireshark Master Academy is intended for:
 
 - Cybersecurity education
-- Defensive security learning
+- Defensive security training
 - Authorized testing environments
 
-All security activities must be performed legally and with proper authorization.
+All activities must be performed legally and only with proper
+authorization.
 
 ---
 
-# Contact
+## Contact
 
-For security-related reports, use the repository's official communication channels.
+For security-related reports, please use the repository's official
+communication channels.
 
-Please include:
+Include the following information:
 
 - Security issue description
 - Impact assessment
@@ -189,4 +186,5 @@ Please include:
 
 ## Thank You
 
-Responsible security reporting helps improve the quality and safety of Wireshark Master Academy for everyone.
+Responsible security reporting helps improve the quality and safety of
+Wireshark Master Academy for everyone.
